@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - Encodal Technologies</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="blog.css" />
+    <link rel="icon" href="../Assets/logo.png" />
+  </head>
+
+  <body>
+    <div class="main_container">
+      <!-- ================= NAVBAR ================= -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3 position-fixed top-0 w-100"
+        style="z-index: 100"
+      >
+        <div class="container">
+          <a class="navbar-brand" href="../home/Home.html">
+            <img src="../Assets/logo.png" class="logo" alt="Encodal Logo" />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link" href="../home/Home.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../about/About.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../services/Services.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../company-profile-main/portfio.html">Portfolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active fw-semibold text-primary" href="../blogs/Blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a href="../Contact/contact.html" class="btn btn-primary px-4 ms-lg-3">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ================= SIMPLE HERO SECTION ================= -->
+      <section class="hero_section_wrapper py-5">
+        <section class="hero_section py-5">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero_title fw-bold mb-4">Encodal Blog</h1>
+                <p class="hero_text mb-4">
+                  Insights, tutorials, and updates on web development, app creation, 
+                  UI/UX design, and digital transformation strategies.
+                </p>
+                <div class="search-container mx-auto">
+                  <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Search articles...">
+                    <button class="btn btn-primary" type="button">
+                      <i class="fas fa-search"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ================= MAIN BLOG CONTENT ================= -->
+      <section class="blog-main-section py-5">
+        <div class="container">
+          <div class="row">
+            <!-- Blog Posts Column -->
+            <div class="col-lg-8">
+              <!-- Blog Post 1 -->
+              <article class="blog-post mb-5">
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <div class="post-image">
+                      <img src="../Assets/banner_image.avif" class="img-fluid rounded" alt="Blog Post">
+                      <span class="post-category">Web Development</span>
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <div class="post-content">
+                      <div class="post-meta mb-2">
+                        <span class="text-muted me-3">
+                          <i class="far fa-calendar me-1"></i> Dec 15, 2024
+                        </span>
+                        <span class="text-muted">
+                          <i class="far fa-clock me-1"></i> 5 min read
+                        </span>
+                      </div>
+                      <h3 class="post-title fw-bold mb-3">The Future of React in 2025: What You Need to Know</h3>
+                      <p class="post-excerpt mb-4">
+                        Explore the upcoming changes in React ecosystem, new features, and best 
+                        practices for modern web development in the coming year.
+                      </p>
+                      <div class="post-footer d-flex justify-content-between align-items-center">
+                        <div class="author-info d-flex align-items-center">
+                          <img src="https://i.pravatar.cc/40" alt="Author" class="rounded-circle me-2">
+                          <div>
+                            <div class="fw-semibold">Sarah Johnson</div>
+                            <small class="text-muted">Lead Developer</small>
+                          </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Blog Post 2 -->
+              <article class="blog-post mb-5">
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <div class="post-image">
+                      <img src="../Assets/banner_image.avif" class="img-fluid rounded" alt="Blog Post">
+                      <span class="post-category bg-success">UI/UX Design</span>
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <div class="post-content">
+                      <div class="post-meta mb-2">
+                        <span class="text-muted me-3">
+                          <i class="far fa-calendar me-1"></i> Nov 28, 2024
+                        </span>
+                        <span class="text-muted">
+                          <i class="far fa-clock me-1"></i> 8 min read
+                        </span>
+                      </div>
+                      <h3 class="post-title fw-bold mb-3">Minimalist Design Trends for Modern Applications</h3>
+                      <p class="post-excerpt mb-4">
+                        Discover how minimalism is shaping user experience and interface design 
+                        in 2024, creating cleaner and more efficient digital products.
+                      </p>
+                      <div class="post-footer d-flex justify-content-between align-items-center">
+                        <div class="author-info d-flex align-items-center">
+                          <img src="https://i.pravatar.cc/40" alt="Author" class="rounded-circle me-2">
+                          <div>
+                            <div class="fw-semibold">Michael Chen</div>
+                            <small class="text-muted">UI/UX Designer</small>
+                          </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Blog Post 3 -->
+              <article class="blog-post mb-5">
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <div class="post-image">
+                      <img src="../Assets/banner_image.avif" class="img-fluid rounded" alt="Blog Post">
+                      <span class="post-category bg-warning text-dark">Mobile Apps</span>
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <div class="post-content">
+                      <div class="post-meta mb-2">
+                        <span class="text-muted me-3">
+                          <i class="far fa-calendar me-1"></i> Nov 20, 2024
+                        </span>
+                        <span class="text-muted">
+                          <i class="far fa-clock me-1"></i> 6 min read
+                        </span>
+                      </div>
+                      <h3 class="post-title fw-bold mb-3">Building Cross-Platform Apps with Flutter</h3>
+                      <p class="post-excerpt mb-4">
+                        Learn how to create beautiful, natively compiled applications for mobile, 
+                        web, and desktop from a single codebase using Flutter.
+                      </p>
+                      <div class="post-footer d-flex justify-content-between align-items-center">
+                        <div class="author-info d-flex align-items-center">
+                          <img src="https://i.pravatar.cc/40" alt="Author" class="rounded-circle me-2">
+                          <div>
+                            <div class="fw-semibold">Emma Wilson</div>
+                            <small class="text-muted">App Developer</small>
+                          </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Blog Post 4 -->
+              <article class="blog-post mb-5">
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <div class="post-image">
+                      <img src="../Assets/banner_image.avif" class="img-fluid rounded" alt="Blog Post">
+                      <span class="post-category bg-info">E-Commerce</span>
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <div class="post-content">
+                      <div class="post-meta mb-2">
+                        <span class="text-muted me-3">
+                          <i class="far fa-calendar me-1"></i> Nov 15, 2024
+                        </span>
+                        <span class="text-muted">
+                          <i class="far fa-clock me-1"></i> 10 min read
+                        </span>
+                      </div>
+                      <h3 class="post-title fw-bold mb-3">Optimizing Shopify Stores for Maximum Conversion</h3>
+                      <p class="post-excerpt mb-4">
+                        Proven strategies to increase your Shopify store's conversion rate and 
+                        boost sales during the holiday season with advanced optimization techniques.
+                      </p>
+                      <div class="post-footer d-flex justify-content-between align-items-center">
+                        <div class="author-info d-flex align-items-center">
+                          <img src="https://i.pravatar.cc/40" alt="Author" class="rounded-circle me-2">
+                          <div>
+                            <div class="fw-semibold">David Park</div>
+                            <small class="text-muted">E-Commerce Expert</small>
+                          </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Blog Post 5 -->
+              <article class="blog-post mb-5">
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <div class="post-image">
+                      <img src="../Assets/banner_image.avif" class="img-fluid rounded" alt="Blog Post">
+                      <span class="post-category bg-danger">Digital Marketing</span>
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <div class="post-content">
+                      <div class="post-meta mb-2">
+                        <span class="text-muted me-3">
+                          <i class="far fa-calendar me-1"></i> Nov 10, 2024
+                        </span>
+                        <span class="text-muted">
+                          <i class="far fa-clock me-1"></i> 7 min read
+                        </span>
+                      </div>
+                      <h3 class="post-title fw-bold mb-3">SEO Strategies for 2025: What's Changing?</h3>
+                      <p class="post-excerpt mb-4">
+                        Stay ahead of the curve with the latest SEO trends and algorithm updates 
+                        that will impact your website's visibility and search rankings next year.
+                      </p>
+                      <div class="post-footer d-flex justify-content-between align-items-center">
+                        <div class="author-info d-flex align-items-center">
+                          <img src="https://i.pravatar.cc/40" alt="Author" class="rounded-circle me-2">
+                          <div>
+                            <div class="fw-semibold">Alex Rivera</div>
+                            <small class="text-muted">SEO Specialist</small>
+                          </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+
+            <!-- Sidebar Column -->
+            <div class="col-lg-4">
+              <!-- Categories Widget -->
+              <div class="sidebar-widget mb-4">
+                <h4 class="widget-title fw-bold mb-3">Categories</h4>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>Web Development</span>
+                      <span class="badge bg-primary">12</span>
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>Mobile Apps</span>
+                      <span class="badge bg-success">8</span>
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>UI/UX Design</span>
+                      <span class="badge bg-warning">15</span>
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>E-Commerce</span>
+                      <span class="badge bg-info">7</span>
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>Digital Marketing</span>
+                      <span class="badge bg-danger">5</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="d-flex justify-content-between align-items-center p-2 rounded">
+                      <span>Technology</span>
+                      <span class="badge bg-secondary">9</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Recent Posts Widget -->
+              <div class="sidebar-widget mb-4">
+                <h4 class="widget-title fw-bold mb-3">Recent Posts</h4>
+                <div class="recent-post mb-3">
+                  <a href="#" class="d-flex align-items-start">
+                    <div class="flex-shrink-0">
+                      <img src="../Assets/banner_image.avif" alt="Recent Post" width="70" height="70" class="rounded">
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h6 class="fw-semibold mb-1">React Performance Optimization</h6>
+                      <small class="text-muted">Nov 25, 2024</small>
+                    </div>
+                  </a>
+                </div>
+                <div class="recent-post mb-3">
+                  <a href="#" class="d-flex align-items-start">
+                    <div class="flex-shrink-0">
+                      <img src="../Assets/banner_image.avif" alt="Recent Post" width="70" height="70" class="rounded">
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h6 class="fw-semibold mb-1">Mobile First Design Strategy</h6>
+                      <small class="text-muted">Nov 18, 2024</small>
+                    </div>
+                  </a>
+                </div>
+                <div class="recent-post">
+                  <a href="#" class="d-flex align-items-start">
+                    <div class="flex-shrink-0">
+                      <img src="../Assets/banner_image.avif" alt="Recent Post" width="70" height="70" class="rounded">
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h6 class="fw-semibold mb-1">Node.js Best Practices</h6>
+                      <small class="text-muted">Nov 12, 2024</small>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Newsletter Widget -->
+              <div class="sidebar-widget">
+                <h4 class="widget-title fw-bold mb-3">Newsletter</h4>
+                <p class="text-muted mb-3">Subscribe to get latest updates</p>
+                <form>
+                  <div class="mb-3">
+                    <input type="email" class="form-control" placeholder="Your email">
+                  </div>
+                  <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT CTA ================= -->
+      <section class="contact-cta py-5 text-center bg-light">
+        <div class="container">
+          <h2 class="fw-bold">Have a Project in Mind?</h2>
+          <p class="mt-2">
+            Let's discuss how we can help bring your ideas to life.
+          </p>
+          <a href="../Contact/contact.html" class="btn btn-primary btn-lg mt-3">Contact Us</a>
+        </div>
+      </section>
+
+      <!-- ================= FOOTER SECTION ================= -->
+      <footer class="footer bg-dark text-white pt-5 pb-4">
+        <div class="container">
+          <div class="row">
+            <div class="Company-info col-md-4 mb-4">
+              <h5 class="fw-bold mb-3">Encodal Technologies</h5>
+              <p>
+                We build digital solutions including web development, app
+                development, UI/UX design & enterprise software.
+              </p>
+              <div class="social-icons mt-3">
+                <a href="#" class="text-white me-3 fs-5"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="#" class="text-white me-3 fs-5"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="text-white me-3 fs-5"
+                  ><i class="fab fa-linkedin"></i
+                ></a>
+                <a href="#" class="text-white fs-5"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="quick-link col-md-2 mb-4">
+              <h6 class="fw-bold mb-3">Quick Links</h6>
+              <ul class="list-unstyled footer-links">
+                <li>
+                  <a href="../home/Home.html" class="text-white text-decoration-none">Home</a>
+                </li>
+                <li>
+                  <a href="../about/About.html" class="text-white text-decoration-none">About</a>
+                </li>
+                <li>
+                  <a href="../services/Services.html" class="text-white text-decoration-none"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a href="../company-profile-main/portfio.html" class="text-white text-decoration-none"
+                    >Portfolio</a
+                  >
+                </li>
+                <li>
+                  <a href="../blogs/Blog.html" class="text-white text-decoration-none"
+                    >Blog</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="Company-info-services col-md-3 mb-4">
+              <h6 class="fw-bold mb-3">Our Services</h6>
+              <ul class="list-unstyled footer-links">
+                <li>
+                  <a href="#" class="text-white text-decoration-none"
+                    >Web Development</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-white text-decoration-none"
+                    >App Development</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-white text-decoration-none"
+                    >UI/UX Design</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-white text-decoration-none"
+                    >E-Commerce Solutions</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-white text-decoration-none"
+                    >Digital Marketing</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-md-3 mb-4">
+              <h6 class="fw-bold mb-3">Contact Us</h6>
+              <p class="mb-2">
+                <i class="fas fa-map-marker-alt me-2"></i> Lahore, Pakistan
+              </p>
+              <p class="mb-2">
+                <i class="fas fa-envelope me-2"></i> info@encodal.com
+              </p>
+              <p class="mb-2">
+                <i class="fas fa-phone me-2"></i> +92 300 1234567
+              </p>
+            </div>
+          </div>
+          <hr class="border-light" />
+          <div class="text-center">
+            <small>© 2025 Encodal Technologies. All Rights Reserved.</small>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
